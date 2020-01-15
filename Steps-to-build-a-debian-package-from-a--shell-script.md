@@ -19,5 +19,5 @@ Create `debian/install` with installation instructions:
 hydra.sh usr/bin
 ```
 
-Build the project using `debuild -us -uc`. Using these flags tells `debuild` to proceed without GPG signing any `.changes` or `.dsc` files.
+Build the project using `debuild -us -uc`. Using these flags tells `debuild` to proceed without GPG signing any `.changes` or `.dsc` files. However, signatures are required for a release into the APT repositories. See [this post](https://blog.packagecloud.io/eng/2014/10/28/howto-gpg-sign-verify-deb-packages-apt-repositories/) for more information.
 

@@ -1,7 +1,7 @@
 ## Versioning
 * versions are released using (service-specific) git tags
 * semantic versioning based on commit history since last (service-specific) tag
-* version bump is determined by conventional commits as follows:
+* a version bump is determined by conventional commits as follows:
   * `fix:` - patch bump
   * `build:` - patch bump
   * `chore:` - patch bump
@@ -20,4 +20,6 @@
 * the service to be released should also be recognizable by changed files
   * needs to follow `.hydraignore`
   * precedence order should be determined
+* the names and locations of the services need to be specified
 * branch configuration for pre-release and build identifiers
+* configurations should be possible using a config file in the repository root or via command line arguments

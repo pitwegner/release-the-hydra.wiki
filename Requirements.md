@@ -20,7 +20,8 @@
 ## General
 
 * hydra shall be entirely compatible to run in CI environments without human interaction
-* it shall run platform independent (we'll start with debian-based distributions)
+* it shall run platform independent (we'll start with debian-based distributions
+* it shall ship using official debian packages and Docker (own images such as `docker run -v my_project:/usr/src/app pitwegner/hydra:latest`
 
 ## Configuration
 
